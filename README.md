@@ -1,5 +1,7 @@
 # CodeOps-Agent
 
+[Architecture](#architecture) · [Quick start](#quick-start) · [Development and tests](#development-and-tests)
+
 CodeOps-Agent is a local-first coding agent for working in real Git
 repositories. It separates model decisions from machine-side effects so that
 file changes, shell commands, Git operations, network access, and MCP tools
